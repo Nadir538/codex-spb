@@ -1,0 +1,8 @@
+{
+  "name": "Petersburg Codex",
+  "description": "Techno-Imperial terminal access to the encrypted archives of Saint Petersburg history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
